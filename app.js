@@ -85,6 +85,24 @@ let storeData = {
   reviews: []
 };
 
+const tgApp = window.Telegram && window.Telegram.WebApp ? window.Telegram.WebApp : null;
+if (tgApp) {
+  try {
+    tgApp.ready();
+    tgApp.expand();
+    if (tgApp.setHeaderColor) tgApp.setHeaderColor("#ffffff");
+    if (tgApp.setBackgroundColor) tgApp.setBackgroundColor("#f6f7f9");
+  } catch (e) {}
+}
+
+function getTgUserDefaults() {
+  const u = tgApp && tgApp.initDataUnsafe ? tgApp.initDataUnsafe.user : null;
+  if (!u) return { name: "", username: "" };
+  const name = [u.first_name, u.last_name].filter(Boolean).join(" ");
+  const username = u.username ? `@${u.username}` : "";
+  return { name, username };
+}
+
 let cart = JSON.parse(localStorage.getItem("hsm_cart") || "[]");
 
 function saveCart() {
@@ -701,12 +719,19 @@ function renderCartModal() {
     </form>
   `;
 
+  const tgUser = getTgUserDefaults();
   body.querySelectorAll("[data-cmethod]").forEach((b) =>
     b.addEventListener("click", () => {
       cartMethod = b.dataset.cmethod;
       renderCartModal();
     })
   );
+  if (tgUser.name && !document.getElementById("cartClientName").value) {
+    document.getElementById("cartClientName").value = tgUser.name;
+  }
+  if (tgUser.username && cartMethod === "Telegram" && !document.getElementById("cartContactValue").value) {
+    document.getElementById("cartContactValue").value = tgUser.username;
+  }
 
   document.getElementById("cartCheckoutForm").addEventListener("submit", submitCartOrder);
 }

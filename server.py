@@ -16,6 +16,11 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent
 DB_PATH = BASE_DIR / "data" / "db.json"
 PORT = int(os.environ.get("PORT", 8080))
+APP_URL = (
+    os.environ.get("RENDER_EXTERNAL_URL")
+    or os.environ.get("APP_URL")
+    or "https://hockey-sticks-market.onrender.com"
+).rstrip("/")
 DB_LOCK = threading.Lock()
 
 
