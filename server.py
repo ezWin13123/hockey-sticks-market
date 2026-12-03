@@ -443,6 +443,9 @@ class HockeyStoreHandler(http.server.SimpleHTTPRequestHandler):
         parsed = urllib.parse.urlparse(self.path)
         path = parsed.path
 
+        if path in ("/health", "/ping"):
+            return self._send_json(200, {"ok": True, "status": "alive"})
+
         if path == "/admin":
             self.path = "/admin.html"
             return super().do_GET()
