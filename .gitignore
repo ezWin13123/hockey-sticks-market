@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+inspect_sites.py
+scrape_*.py
+fetch_*.py
+fix_ccm_photos.py
+parse_txt.py
+txt.txt

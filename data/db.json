@@ -1,0 +1,3889 @@
+{
+  "settings": {
+    "storeName": "Hockey Sticks Market",
+    "tagline": "Оригинальные и PRO-клюшки CCM, Bauer, Sherwood, Заряд. Самовывоз в Екатеринбурге и отправка СДЭК по всей РФ · Грип-лента в подарок!",
+    "city": "Екатеринбург (самовывоз) · Доставка по РФ",
+    "avitoUrl": "https://www.avito.ru/brands/0f24158eb5fe6df7c9484b8e83c71165/all/sport_i_otdyh?iid=8131674581&src=search_seller_info&sellerId=de204b5891615ac939ef6dca76315984",
+    "avitoRating": "5.0",
+    "avitoReviewsCount": 48,
+    "telegramBotToken": "9261596037:AAEVQSIBfQ3_XM49f9pobmvTYp5sNgmP2T0",
+    "telegramChatId": "",
+    "adminPassword": "admin",
+    "vkUrl": "https://m.vk.com/hockey_sticks_market",
+    "contacts": [
+      {
+        "name": "Станислав",
+        "phone": "+7 922 133-32-58",
+        "telegram": "@Stanislav_Olegovich_86"
+      },
+      {
+        "name": "Игорь",
+        "phone": "+7 909 007-95-55",
+        "telegram": "@IgorMeda"
+      }
+    ],
+    "webAppUrl": ""
+  },
+  "sticks": [
+    {
+      "id": "ccm-tacks-recharge-pro",
+      "brand": "CCM",
+      "model": "TACKS RECHARGE PRO",
+      "category": "Игровые",
+      "kickPoint": "Mid Kick",
+      "price": 7999,
+      "badge": "Новинка",
+      "active": true,
+      "image": "assets/products/official/ccm-ghost-real-0.webp",
+      "description": "Оригинальная/PRO модель CCM TACKS RECHARGE PRO. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 70,
+          "color": "Стандарт",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 70,
+          "color": "Стандарт",
+          "qty": 2
+        }
+      ],
+      "stock": 3,
+      "hands": [
+        "L"
+      ],
+      "flexes": [
+        70
+      ],
+      "curves": [
+        "P28",
+        "P29"
+      ],
+      "colors": [],
+      "images": [
+        "assets/products/official/ccm-ghost-real-0.webp",
+        "assets/products/official/ccm-ghost-real-1.webp",
+        "assets/products/official/ccm-ghost-real-2.webp",
+        "assets/products/official/ccm-ghost-real-3.webp",
+        "assets/products/official/ccm-ghost-real-4.webp"
+      ],
+      "oldPrice": null
+    },
+    {
+      "id": "ccm-unleashed-pro",
+      "brand": "CCM",
+      "model": "UNLEASHED PRO",
+      "category": "SR",
+      "kickPoint": "Low Kick",
+      "price": 7999,
+      "badge": "Новинка",
+      "active": true,
+      "image": "assets/products/official/ccm-unleashed-real-0.webp",
+      "description": "Оригинальная/PRO модель CCM UNLEASHED PRO. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 85,
+          "color": "сер",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 85,
+          "color": "сер",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 85,
+          "color": "Стандарт",
+          "qty": 4
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 75,
+          "color": "сер",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 75,
+          "color": "Стандарт",
+          "qty": 4
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 75,
+          "color": "сер",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 75,
+          "color": "Стандарт",
+          "qty": 4
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 70,
+          "color": "Стандарт",
+          "qty": 7
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 70,
+          "color": "Стандарт",
+          "qty": 16
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 65,
+          "color": "сер",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 65,
+          "color": "сер",
+          "qty": 5
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 65,
+          "color": "Стандарт",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 55,
+          "color": "Стандарт",
+          "qty": 3
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 55,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 55,
+          "color": "сер",
+          "qty": 3
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 50,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 40,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 30,
+          "color": "Стандарт",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 30,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 20,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 85,
+          "color": "сер",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 85,
+          "color": "сер",
+          "qty": 2
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 75,
+          "color": "сер",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 70,
+          "color": "Стандарт",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 70,
+          "color": "сер",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 50,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 40,
+          "color": "Стандарт",
+          "qty": 2
+        }
+      ],
+      "stock": 63,
+      "hands": [
+        "L",
+        "R"
+      ],
+      "flexes": [
+        "30",
+        "40",
+        "55",
+        "65",
+        "70",
+        "75",
+        "85"
+      ],
+      "curves": [
+        "P28",
+        "P29"
+      ],
+      "colors": [
+        "сер"
+      ],
+      "images": [
+        "assets/products/official/ccm-unleashed-real-0.webp",
+        "assets/products/official/ccm-unleashed-real-1.webp",
+        "assets/products/official/ccm-unleashed-real-2.webp",
+        "assets/products/official/ccm-unleashed-real-3.webp",
+        "assets/products/official/ccm-unleashed-real-4.webp"
+      ],
+      "oldPrice": 9000
+    },
+    {
+      "id": "ccm-trigger-10-pro",
+      "brand": "CCM",
+      "model": "TRIGGER 10 PRO",
+      "category": "Игровые",
+      "kickPoint": "Low Kick",
+      "price": 7999,
+      "badge": "",
+      "active": true,
+      "image": "assets/products/trigger-10-pro.jpg",
+      "description": "Оригинальная/PRO модель CCM TRIGGER 10 PRO. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 70,
+          "color": "Стандарт",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 70,
+          "color": "черн",
+          "qty": 5
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 65,
+          "color": "Стандарт",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 65,
+          "color": "Стандарт",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 55,
+          "color": "черн",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 55,
+          "color": "фиол",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 55,
+          "color": "Стандарт",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 40,
+          "color": "чер",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 30,
+          "color": "чер",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 30,
+          "color": "черн",
+          "qty": 0
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 85,
+          "color": "бел",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 85,
+          "color": "Стандарт",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 75,
+          "color": "Стандарт",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 55,
+          "color": "чер",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 40,
+          "color": "чер",
+          "qty": 1
+        }
+      ],
+      "stock": 21,
+      "hands": [
+        "L",
+        "R"
+      ],
+      "flexes": [
+        40,
+        55,
+        65,
+        70,
+        75,
+        85
+      ],
+      "curves": [
+        "P28",
+        "P29"
+      ],
+      "colors": [
+        "бел",
+        "фиол",
+        "чер",
+        "черн"
+      ],
+      "images": [
+        "assets/products/trigger-10-pro.jpg",
+        "assets/products/official/ccm-unleashed-real-0.webp",
+        "assets/products/official/ccm-unleashed-real-1.webp",
+        "assets/products/official/ccm-unleashed-real-2.webp",
+        "assets/products/official/ccm-unleashed-real-3.webp"
+      ]
+    },
+    {
+      "id": "ccm-ft9-pro",
+      "brand": "CCM",
+      "model": "FT9 PRO",
+      "category": "Игровые",
+      "kickPoint": "Hybrid Kick",
+      "price": 7999,
+      "badge": "Хит",
+      "active": true,
+      "image": "assets/products/official/ccm-ft9-real-0.webp",
+      "description": "Оригинальная/PRO модель CCM FT9 PRO. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 85,
+          "color": "черн",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 85,
+          "color": "сер",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 85,
+          "color": "сер",
+          "qty": 10
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 75,
+          "color": "сер",
+          "qty": 4
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 75,
+          "color": "жёлт",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 75,
+          "color": "син",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 75,
+          "color": "зел",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 75,
+          "color": "сер",
+          "qty": 23
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 70,
+          "color": "сер",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 70,
+          "color": "син",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 70,
+          "color": "крас",
+          "qty": 6
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 70,
+          "color": "син",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 70,
+          "color": "сер",
+          "qty": 21
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 65,
+          "color": "сер",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 65,
+          "color": "чер",
+          "qty": 3
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 65,
+          "color": "желт",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 65,
+          "color": "бир",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 65,
+          "color": "сер",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 65,
+          "color": "бир",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 65,
+          "color": "желт",
+          "qty": 3
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 65,
+          "color": "син",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 55,
+          "color": "бир",
+          "qty": 3
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 55,
+          "color": "сер",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 55,
+          "color": "син",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 55,
+          "color": "син",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 55,
+          "color": "бир",
+          "qty": 4
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 55,
+          "color": "сер",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 55,
+          "color": "черн",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 50,
+          "color": "сер",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 50,
+          "color": "черн",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 50,
+          "color": "бир",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 50,
+          "color": "син",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 50,
+          "color": "черн",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 40,
+          "color": "крас",
+          "qty": 6
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 40,
+          "color": "бир",
+          "qty": 3
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 40,
+          "color": "роз",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 40,
+          "color": "бир",
+          "qty": 3
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 40,
+          "color": "крас",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 40,
+          "color": "сер",
+          "qty": 6
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 40,
+          "color": "зел",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 30,
+          "color": "бир",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 30,
+          "color": "сер",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 30,
+          "color": "роз",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 30,
+          "color": "роз",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 30,
+          "color": "син",
+          "qty": 3
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 30,
+          "color": "бир",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 20,
+          "color": "черн",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 85,
+          "color": "сер",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 85,
+          "color": "сер",
+          "qty": 4
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 75,
+          "color": "сер",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 70,
+          "color": "сер",
+          "qty": 3
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 70,
+          "color": "сер",
+          "qty": 0
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 65,
+          "color": "голуб",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 65,
+          "color": "желт",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 65,
+          "color": "черн",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 65,
+          "color": "син",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 65,
+          "color": "черн",
+          "qty": 2
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 55,
+          "color": "крас",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 55,
+          "color": "черн",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 55,
+          "color": "желт",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 55,
+          "color": "черн",
+          "qty": 0
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 55,
+          "color": "зел",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 50,
+          "color": "черн",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 50,
+          "color": "желт",
+          "qty": 2
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 50,
+          "color": "сер",
+          "qty": 2
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 50,
+          "color": "черн",
+          "qty": 2
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 50,
+          "color": "жёлт",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 40,
+          "color": "черн",
+          "qty": 2
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 40,
+          "color": "крас",
+          "qty": 4
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 40,
+          "color": "крас",
+          "qty": 2
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 30,
+          "color": "бир",
+          "qty": 2
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 30,
+          "color": "бир",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 20,
+          "color": "бир",
+          "qty": 0
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 20,
+          "color": "черн",
+          "qty": 1
+        }
+      ],
+      "stock": 169,
+      "hands": [
+        "L",
+        "R"
+      ],
+      "flexes": [
+        20,
+        30,
+        40,
+        50,
+        55,
+        65,
+        70,
+        75,
+        85
+      ],
+      "curves": [
+        "P28",
+        "P29"
+      ],
+      "colors": [
+        "бир",
+        "голуб",
+        "желт",
+        "жёлт",
+        "зел",
+        "крас",
+        "роз",
+        "сер",
+        "син",
+        "чер",
+        "черн"
+      ],
+      "images": [
+        "assets/products/official/ccm-ft9-real-0.webp",
+        "assets/products/official/ccm-ft9-real-1.webp",
+        "assets/products/official/ccm-ft9-real-2.webp",
+        "assets/products/official/ccm-ft9-real-3.webp",
+        "assets/products/official/ccm-ft9-real-4.webp"
+      ],
+      "oldPrice": null
+    },
+    {
+      "id": "ccm-xf-ghost",
+      "brand": "CCM",
+      "model": "XF GHOST",
+      "category": "Игровые",
+      "kickPoint": "Mid Kick",
+      "price": 7999,
+      "badge": "PRO",
+      "active": true,
+      "image": "assets/products/official/ccm-ghost-real-0.webp",
+      "description": "Оригинальная/PRO модель CCM XF GHOST. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 85,
+          "color": "Стандарт",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 85,
+          "color": "Стандарт",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 75,
+          "color": "Стандарт",
+          "qty": 3
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 75,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 75,
+          "color": "белая",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 70,
+          "color": "белая",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 70,
+          "color": "Стандарт",
+          "qty": 7
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 70,
+          "color": "Стандарт",
+          "qty": 3
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 65,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 65,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 55,
+          "color": "Стандарт",
+          "qty": 4
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 55,
+          "color": "Стандарт",
+          "qty": 5
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 50,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 40,
+          "color": "Стандарт",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 30,
+          "color": "Стандарт",
+          "qty": 2
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 85,
+          "color": "Стандарт",
+          "qty": 2
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 85,
+          "color": "Стандарт",
+          "qty": 2
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 75,
+          "color": "Стандарт",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 65,
+          "color": "Стандарт",
+          "qty": 2
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 55,
+          "color": "Стандарт",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 55,
+          "color": "Стандарт",
+          "qty": 1
+        }
+      ],
+      "stock": 40,
+      "hands": [
+        "L",
+        "R"
+      ],
+      "flexes": [
+        30,
+        40,
+        55,
+        65,
+        70,
+        75,
+        85
+      ],
+      "curves": [
+        "P28",
+        "P29"
+      ],
+      "colors": [
+        "белая"
+      ],
+      "images": [
+        "assets/products/official/ccm-ghost-real-0.webp",
+        "assets/products/official/ccm-ghost-real-1.webp",
+        "assets/products/official/ccm-ghost-real-2.webp",
+        "assets/products/official/ccm-ghost-real-3.webp",
+        "assets/products/official/ccm-ghost-real-4.webp"
+      ],
+      "oldPrice": null
+    },
+    {
+      "id": "ccm-vizion-2",
+      "brand": "CCM",
+      "model": "VIZION 2",
+      "category": "Игровые",
+      "kickPoint": "Low Kick",
+      "price": 7999,
+      "badge": "PRO",
+      "active": true,
+      "image": "assets/products/vizion.jpg",
+      "description": "Оригинальная/PRO модель CCM VIZION 2. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 85,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 85,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 75,
+          "color": "Стандарт",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 75,
+          "color": "Стандарт",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 70,
+          "color": "Стандарт",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 70,
+          "color": "Стандарт",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 65,
+          "color": "Стандарт",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 55,
+          "color": "Стандарт",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 55,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 50,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 40,
+          "color": "Стандарт",
+          "qty": 1
+        }
+      ],
+      "stock": 10,
+      "hands": [
+        "L"
+      ],
+      "flexes": [
+        40,
+        55,
+        65,
+        70,
+        75
+      ],
+      "curves": [
+        "P28",
+        "P29"
+      ],
+      "colors": [],
+      "images": [
+        "assets/products/vizion.jpg"
+      ]
+    },
+    {
+      "id": "ccm-vizion",
+      "brand": "CCM",
+      "model": "VIZION",
+      "category": "Игровые",
+      "kickPoint": "Low Kick",
+      "price": 7999,
+      "badge": "PRO",
+      "active": true,
+      "image": "assets/products/vizion.jpg",
+      "description": "Оригинальная/PRO модель CCM VIZION. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 85,
+          "color": "Стандарт",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 85,
+          "color": "Стандарт",
+          "qty": 6
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 75,
+          "color": "Стандарт",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 70,
+          "color": "Стандарт",
+          "qty": 13
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 70,
+          "color": "Стандарт",
+          "qty": 2
+        }
+      ],
+      "stock": 23,
+      "hands": [
+        "L"
+      ],
+      "flexes": [
+        70,
+        75,
+        85
+      ],
+      "curves": [
+        "P28",
+        "P29"
+      ],
+      "colors": [],
+      "images": [
+        "assets/products/vizion.jpg"
+      ]
+    },
+    {
+      "id": "ccm-ft8-pro",
+      "brand": "CCM",
+      "model": "FT8 PRO",
+      "category": "Игровые",
+      "kickPoint": "Hybrid Kick",
+      "price": 7999,
+      "badge": "",
+      "active": true,
+      "image": "assets/products/official/ccm-ft9-real-0.webp",
+      "description": "Оригинальная/PRO модель CCM FT8 PRO. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 85,
+          "color": "син",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 75,
+          "color": "оран",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 70,
+          "color": "сер",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 70,
+          "color": "син",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 70,
+          "color": "оран",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 65,
+          "color": "крас",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 40,
+          "color": "черн",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 85,
+          "color": "крас",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 75,
+          "color": "крас",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 65,
+          "color": "крас",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 55,
+          "color": "син",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 40,
+          "color": "Стандарт",
+          "qty": 1
+        }
+      ],
+      "stock": 8,
+      "hands": [
+        "L",
+        "R"
+      ],
+      "flexes": [
+        40,
+        65,
+        75,
+        85
+      ],
+      "curves": [
+        "P28",
+        "P29"
+      ],
+      "colors": [
+        "крас",
+        "оран",
+        "син",
+        "черн"
+      ],
+      "images": [
+        "assets/products/official/ccm-ft9-real-0.webp",
+        "assets/products/official/ccm-ft9-real-1.webp",
+        "assets/products/official/ccm-ft9-real-2.webp",
+        "assets/products/official/ccm-ft9-real-3.webp",
+        "assets/products/official/ccm-ft9-real-4.webp"
+      ],
+      "oldPrice": null
+    },
+    {
+      "id": "ccm-ft7-pro",
+      "brand": "CCM",
+      "model": "FT7 PRO",
+      "category": "Игровые",
+      "kickPoint": "Hybrid Kick",
+      "price": 7999,
+      "badge": "",
+      "active": true,
+      "image": "assets/products/official/ccm-ft9-real-0.webp",
+      "description": "Оригинальная/PRO модель CCM FT7 PRO. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 55,
+          "color": "крас",
+          "qty": 1
+        }
+      ],
+      "stock": 1,
+      "hands": [
+        "L"
+      ],
+      "flexes": [
+        55
+      ],
+      "curves": [
+        "P29"
+      ],
+      "colors": [
+        "крас"
+      ],
+      "images": [
+        "assets/products/official/ccm-ft9-real-0.webp",
+        "assets/products/official/ccm-ft9-real-1.webp",
+        "assets/products/official/ccm-ft9-real-2.webp",
+        "assets/products/official/ccm-ft9-real-3.webp",
+        "assets/products/official/ccm-ft9-real-4.webp"
+      ]
+    },
+    {
+      "id": "true-sherwood-project-x-smoke",
+      "brand": "True / Sherwood",
+      "model": "PROJECT-X SMOKE",
+      "category": "Игровые",
+      "kickPoint": "Low Kick",
+      "price": 7999,
+      "badge": "Новинка",
+      "active": true,
+      "image": "assets/products/project-x.jpg",
+      "description": "Оригинальная/PRO модель True / Sherwood PROJECT-X SMOKE. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 85,
+          "color": "Стандарт",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 75,
+          "color": "Стандарт",
+          "qty": 1
+        }
+      ],
+      "stock": 2,
+      "hands": [
+        "L"
+      ],
+      "flexes": [
+        75,
+        85
+      ],
+      "curves": [
+        "P28",
+        "P29"
+      ],
+      "colors": [],
+      "images": [
+        "assets/products/project-x.jpg"
+      ],
+      "oldPrice": null
+    },
+    {
+      "id": "bauer-pulse-2",
+      "brand": "Bauer",
+      "model": "PULSE-2",
+      "category": "Игровые",
+      "kickPoint": "Mid/Low Kick",
+      "price": 7999,
+      "badge": "Новинка",
+      "active": true,
+      "image": "assets/products/official/mb-pulse-0.png",
+      "description": "Оригинальная/PRO модель Bauer PULSE-2. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 87,
+          "color": "Стандарт",
+          "qty": 4
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 87,
+          "color": "Стандарт",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 77,
+          "color": "Стандарт",
+          "qty": 4
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 77,
+          "color": "Стандарт",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 70,
+          "color": "Стандарт",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 70,
+          "color": "Стандарт",
+          "qty": 5
+        }
+      ],
+      "stock": 18,
+      "hands": [
+        "L"
+      ],
+      "flexes": [
+        70,
+        77,
+        87
+      ],
+      "curves": [
+        "P28",
+        "P92"
+      ],
+      "colors": [],
+      "images": [
+        "assets/products/official/mb-pulse-0.png",
+        "assets/products/official/mb-pulse-1.png"
+      ],
+      "oldPrice": null
+    },
+    {
+      "id": "bauer-fuse",
+      "brand": "Bauer",
+      "model": "FUSE",
+      "category": "Игровые",
+      "kickPoint": "Mid Kick",
+      "price": 7999,
+      "badge": "Новинка",
+      "active": true,
+      "image": "assets/products/official/mb-fuse-0.png",
+      "description": "Оригинальная/PRO модель Bauer FUSE. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 87,
+          "color": "крас",
+          "qty": 11
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 87,
+          "color": "зел",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 87,
+          "color": "крас",
+          "qty": 8
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 87,
+          "color": "зел",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 77,
+          "color": "крас",
+          "qty": 9
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 77,
+          "color": "крас",
+          "qty": 11
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 77,
+          "color": "зел",
+          "qty": 6
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 70,
+          "color": "крас",
+          "qty": 7
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 70,
+          "color": "зел",
+          "qty": 3
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 70,
+          "color": "крас",
+          "qty": 6
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 70,
+          "color": "зел",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 50,
+          "color": "зел",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 50,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 40,
+          "color": "Стандарт",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 40,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 30,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 30,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "R",
+          "curve": "P92",
+          "flex": 87,
+          "color": "крас",
+          "qty": 0
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 87,
+          "color": "крас",
+          "qty": 2
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 87,
+          "color": "зел",
+          "qty": 2
+        },
+        {
+          "hand": "R",
+          "curve": "P92",
+          "flex": 77,
+          "color": "зел",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 77,
+          "color": "крас",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 77,
+          "color": "зел",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P92",
+          "flex": 70,
+          "color": "крас",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P92",
+          "flex": 70,
+          "color": "зел",
+          "qty": 2
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 70,
+          "color": "зел",
+          "qty": 0
+        }
+      ],
+      "stock": 74,
+      "hands": [
+        "L",
+        "R"
+      ],
+      "flexes": [
+        40,
+        50,
+        70,
+        77,
+        87
+      ],
+      "curves": [
+        "P28",
+        "P92"
+      ],
+      "colors": [
+        "зел",
+        "крас"
+      ],
+      "images": [
+        "assets/products/official/mb-fuse-0.png",
+        "assets/products/official/mb-fuse-1.png"
+      ],
+      "oldPrice": null
+    },
+    {
+      "id": "bauer-pulse",
+      "brand": "Bauer",
+      "model": "PULSE",
+      "category": "Игровые",
+      "kickPoint": "Mid/Low Kick",
+      "price": 7999,
+      "badge": "Хит",
+      "active": true,
+      "image": "assets/products/official/mb-pulse-0.png",
+      "description": "Оригинальная/PRO модель Bauer PULSE. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 87,
+          "color": "граф",
+          "qty": 7
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 87,
+          "color": "сер",
+          "qty": 3
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 87,
+          "color": "бир",
+          "qty": 12
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 87,
+          "color": "граф",
+          "qty": 12
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 77,
+          "color": "бир",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 77,
+          "color": "граф",
+          "qty": 10
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 77,
+          "color": "бир",
+          "qty": 11
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 77,
+          "color": "граф",
+          "qty": 16
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 70,
+          "color": "граф",
+          "qty": 12
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 70,
+          "color": "крас",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 70,
+          "color": "золот",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 70,
+          "color": "граф",
+          "qty": 15
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 70,
+          "color": "бир",
+          "qty": 5
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 65,
+          "color": "бир",
+          "qty": 3
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 55,
+          "color": "бир",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 55,
+          "color": "сер",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 55,
+          "color": "бир",
+          "qty": 4
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 55,
+          "color": "граф сер",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 55,
+          "color": "граф оран",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 50,
+          "color": "бир",
+          "qty": 3
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 50,
+          "color": "граф сер",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 50,
+          "color": "граф фиол",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 50,
+          "color": "граф сер",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 40,
+          "color": "граф фио",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 40,
+          "color": "граф крас",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 40,
+          "color": "граф сер",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 40,
+          "color": "граф золот",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 40,
+          "color": "крас",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 30,
+          "color": "граф сер",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 30,
+          "color": "бир",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 30,
+          "color": "сер",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 30,
+          "color": "граф оранж",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 20,
+          "color": "граф сер",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P92",
+          "flex": 87,
+          "color": "граф",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P92",
+          "flex": 87,
+          "color": "черн",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P92",
+          "flex": 87,
+          "color": "бир",
+          "qty": 3
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 87,
+          "color": "бир",
+          "qty": 2
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 87,
+          "color": "граф",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P92",
+          "flex": 77,
+          "color": "бир",
+          "qty": 0
+        },
+        {
+          "hand": "R",
+          "curve": "P92",
+          "flex": 77,
+          "color": "граф",
+          "qty": 3
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 77,
+          "color": "бир",
+          "qty": 3
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 77,
+          "color": "граф",
+          "qty": 3
+        },
+        {
+          "hand": "R",
+          "curve": "P92",
+          "flex": 70,
+          "color": "граф",
+          "qty": 4
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 70,
+          "color": "граф",
+          "qty": 3
+        },
+        {
+          "hand": "R",
+          "curve": "P92",
+          "flex": 65,
+          "color": "бир",
+          "qty": 3
+        },
+        {
+          "hand": "R",
+          "curve": "P92",
+          "flex": 55,
+          "color": "бир",
+          "qty": 2
+        },
+        {
+          "hand": "R",
+          "curve": "P92",
+          "flex": 55,
+          "color": "сер",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P92",
+          "flex": 50,
+          "color": "бир",
+          "qty": 2
+        },
+        {
+          "hand": "R",
+          "curve": "P92",
+          "flex": 40,
+          "color": "крас",
+          "qty": 1
+        }
+      ],
+      "stock": 167,
+      "hands": [
+        "L",
+        "R"
+      ],
+      "flexes": [
+        20,
+        30,
+        40,
+        50,
+        55,
+        65,
+        70,
+        77,
+        87
+      ],
+      "curves": [
+        "P28",
+        "P92"
+      ],
+      "colors": [
+        "бир",
+        "граф",
+        "граф золот",
+        "граф оран",
+        "граф сер",
+        "граф фио",
+        "граф фиол",
+        "золот",
+        "крас",
+        "сер",
+        "черн"
+      ],
+      "images": [
+        "assets/products/official/mb-pulse-0.png",
+        "assets/products/official/mb-pulse-1.png"
+      ]
+    },
+    {
+      "id": "bauer-proto-2",
+      "brand": "Bauer",
+      "model": "PROTO-2",
+      "category": "Игровые",
+      "kickPoint": "Mid Kick",
+      "price": 7999,
+      "badge": "PRO",
+      "active": true,
+      "image": "assets/products/official/mb-proto-0.png",
+      "description": "Оригинальная/PRO модель Bauer PROTO-2. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 87,
+          "color": "син",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 87,
+          "color": "фиол",
+          "qty": 4
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 77,
+          "color": "фиол",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 77,
+          "color": "сер",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 70,
+          "color": "бел",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 70,
+          "color": "сер",
+          "qty": 4
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 55,
+          "color": "бел",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 40,
+          "color": "фиол",
+          "qty": 0
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 87,
+          "color": "сер",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 87,
+          "color": "крас",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P92",
+          "flex": 77,
+          "color": "син",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 77,
+          "color": "син",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 70,
+          "color": "сер",
+          "qty": 0
+        }
+      ],
+      "stock": 15,
+      "hands": [
+        "L",
+        "R"
+      ],
+      "flexes": [
+        70,
+        77,
+        87
+      ],
+      "curves": [
+        "P28",
+        "P92"
+      ],
+      "colors": [
+        "крас",
+        "сер",
+        "син",
+        "фиол"
+      ],
+      "images": [
+        "assets/products/official/mb-proto-0.png",
+        "assets/products/official/mb-proto-1.png"
+      ],
+      "oldPrice": null
+    },
+    {
+      "id": "bauer-flylite",
+      "brand": "Bauer",
+      "model": "FLYLITE",
+      "category": "Игровые",
+      "kickPoint": "Low Kick",
+      "price": 7999,
+      "badge": "Хит",
+      "active": true,
+      "image": "assets/products/official/mb-flylite-1.jpg",
+      "description": "Оригинальная/PRO модель Bauer FLYLITE. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 87,
+          "color": "Стандарт",
+          "qty": 4
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 87,
+          "color": "Стандарт",
+          "qty": 3
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 77,
+          "color": "Стандарт",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 77,
+          "color": "Канада",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 77,
+          "color": "Стандарт",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 70,
+          "color": "Стандарт",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 70,
+          "color": "фиол",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 70,
+          "color": "РФ",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 65,
+          "color": "Стандарт",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 65,
+          "color": "Стандарт",
+          "qty": 3
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 55,
+          "color": "Стандарт",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 50,
+          "color": "Стандарт",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 50,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 40,
+          "color": "Стандарт",
+          "qty": 3
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 40,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 30,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 30,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 20,
+          "color": "РФ",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 20,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "R",
+          "curve": "P92",
+          "flex": 87,
+          "color": "Стандарт",
+          "qty": 3
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 77,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "R",
+          "curve": "P92",
+          "flex": 70,
+          "color": "РФ",
+          "qty": 2
+        },
+        {
+          "hand": "R",
+          "curve": "P92",
+          "flex": 65,
+          "color": "Стандарт",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P92",
+          "flex": 50,
+          "color": "зел",
+          "qty": 3
+        },
+        {
+          "hand": "R",
+          "curve": "P28",
+          "flex": 40,
+          "color": "Стандарт",
+          "qty": 1
+        }
+      ],
+      "stock": 35,
+      "hands": [
+        "L",
+        "R"
+      ],
+      "flexes": [
+        40,
+        50,
+        55,
+        65,
+        70,
+        77,
+        87
+      ],
+      "curves": [
+        "P28",
+        "P92"
+      ],
+      "colors": [
+        "Канада",
+        "РФ",
+        "зел",
+        "фиол"
+      ],
+      "images": [
+        "assets/products/official/mb-flylite-1.jpg"
+      ]
+    },
+    {
+      "id": "bauer-twitch",
+      "brand": "Bauer",
+      "model": "TWITCH",
+      "category": "Игровые",
+      "kickPoint": "Low Kick",
+      "price": 7999,
+      "badge": "PRO",
+      "active": true,
+      "image": "assets/products/twitch.jpg",
+      "description": "Оригинальная/PRO модель Bauer TWITCH. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 87,
+          "color": "крас",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 87,
+          "color": "Стандарт",
+          "qty": 2
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 77,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 70,
+          "color": "фиол",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 70,
+          "color": "крас",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 40,
+          "color": "крас",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P92",
+          "flex": 50,
+          "color": "фио",
+          "qty": 1
+        }
+      ],
+      "stock": 7,
+      "hands": [
+        "L",
+        "R"
+      ],
+      "flexes": [
+        40,
+        50,
+        70,
+        87
+      ],
+      "curves": [
+        "P28",
+        "P92"
+      ],
+      "colors": [
+        "крас",
+        "фио",
+        "фиол"
+      ],
+      "images": [
+        "assets/products/twitch.jpg"
+      ]
+    },
+    {
+      "id": "bauer-hyp2rlite",
+      "brand": "Bauer",
+      "model": "HYP2RLITE",
+      "category": "SR",
+      "kickPoint": "Low Kick",
+      "price": 7999,
+      "badge": "PRO",
+      "active": true,
+      "image": "assets/products/official/mb-hyperlite-0.png",
+      "description": "Оригинальная/PRO модель Bauer HYP2RLITE. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "R",
+          "curve": "P92",
+          "flex": 50,
+          "color": "Стандарт",
+          "qty": 1
+        }
+      ],
+      "stock": 1,
+      "hands": [
+        "R"
+      ],
+      "flexes": [
+        "50"
+      ],
+      "curves": [
+        "P92"
+      ],
+      "colors": [],
+      "images": [
+        "assets/products/official/mb-hyperlite-0.png",
+        "assets/products/official/mb-hyperlite-1.png"
+      ],
+      "oldPrice": 9000
+    },
+    {
+      "id": "bauer-hyperlite",
+      "brand": "Bauer",
+      "model": "HYPERLITE",
+      "category": "Игровые",
+      "kickPoint": "Low Kick",
+      "price": 7999,
+      "badge": "",
+      "active": true,
+      "image": "assets/products/official/mb-hyperlite-0.png",
+      "description": "Оригинальная/PRO модель Bauer HYPERLITE. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "R",
+          "curve": "P92",
+          "flex": 50,
+          "color": "Стандарт",
+          "qty": 0
+        }
+      ],
+      "stock": 0,
+      "hands": [
+        "L",
+        "R"
+      ],
+      "flexes": [],
+      "curves": [],
+      "colors": [],
+      "images": [
+        "assets/products/official/mb-hyperlite-0.png",
+        "assets/products/official/mb-hyperlite-1.png"
+      ],
+      "oldPrice": null
+    },
+    {
+      "id": "bauer-flylite",
+      "brand": "Bauer",
+      "model": "FLYLITE Оранж (Вратарская)",
+      "category": "Вратарские",
+      "kickPoint": "Goalie",
+      "price": 11990,
+      "badge": "Вратарская",
+      "active": true,
+      "image": "assets/products/flylite-goalie.jpg",
+      "description": "Оригинальная/PRO модель Bauer FLYLITE Оранж (Вратарская). Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P31",
+          "flex": 25,
+          "color": "Оранж",
+          "qty": 2
+        },
+        {
+          "hand": "R",
+          "curve": "P31",
+          "flex": 26,
+          "color": "Оранж",
+          "qty": 2
+        }
+      ],
+      "stock": 4,
+      "hands": [
+        "L",
+        "R"
+      ],
+      "flexes": [
+        25,
+        26
+      ],
+      "curves": [
+        "P31"
+      ],
+      "colors": [
+        "Оранж"
+      ],
+      "images": [
+        "assets/products/flylite-goalie.jpg"
+      ]
+    },
+    {
+      "id": "bauer-hyp2rlite",
+      "brand": "Bauer",
+      "model": "HYP2RLITE (Вратарская)",
+      "category": "Вратарские",
+      "kickPoint": "Goalie",
+      "price": 11990,
+      "badge": "Вратарская",
+      "active": true,
+      "image": "assets/products/flylite-goalie.jpg",
+      "description": "Оригинальная/PRO модель Bauer HYP2RLITE (Вратарская). Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P31",
+          "flex": 22,
+          "color": "Стандарт",
+          "qty": 1
+        }
+      ],
+      "stock": 1,
+      "hands": [
+        "L"
+      ],
+      "flexes": [
+        22
+      ],
+      "curves": [
+        "P31"
+      ],
+      "colors": [],
+      "images": [
+        "assets/products/flylite-goalie.jpg"
+      ]
+    },
+    {
+      "id": "ccm-9050",
+      "brand": "CCM",
+      "model": "9050 Р (Вратарская)",
+      "category": "Вратарские",
+      "kickPoint": "Goalie",
+      "price": 234990,
+      "badge": "Вратарская",
+      "active": true,
+      "image": "assets/products/flylite-goalie.jpg",
+      "description": "Оригинальная/PRO модель CCM 9050 Р (Вратарская). Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P41",
+          "flex": 23,
+          "color": "Стандарт",
+          "qty": 1
+        }
+      ],
+      "stock": 1,
+      "hands": [
+        "L"
+      ],
+      "flexes": [
+        23
+      ],
+      "curves": [
+        "P41"
+      ],
+      "colors": [],
+      "images": [
+        "assets/products/flylite-goalie.jpg"
+      ]
+    },
+    {
+      "id": "soyuz-soyuz-hit",
+      "brand": "Soyuz",
+      "model": "SOYUZ HIT",
+      "category": "Оригинальные",
+      "kickPoint": "Original",
+      "price": 12990,
+      "badge": "Оригинал",
+      "active": true,
+      "image": "assets/products/project-x.jpg",
+      "description": "Оригинальная/PRO модель Soyuz SOYUZ HIT. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 85,
+          "color": "Стандарт",
+          "qty": 3
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 75,
+          "color": "Стандарт",
+          "qty": 0
+        },
+        {
+          "hand": "L",
+          "curve": "P29",
+          "flex": 75,
+          "color": "Стандарт",
+          "qty": 0
+        }
+      ],
+      "stock": 3,
+      "hands": [
+        "L"
+      ],
+      "flexes": [
+        85
+      ],
+      "curves": [
+        "P28"
+      ],
+      "colors": [],
+      "images": [
+        "assets/products/project-x.jpg"
+      ]
+    },
+    {
+      "id": "soyuz-soyuz-ase",
+      "brand": "Soyuz",
+      "model": "SOYUZ ASE",
+      "category": "Оригинальные",
+      "kickPoint": "Original",
+      "price": 12990,
+      "badge": "Оригинал",
+      "active": true,
+      "image": "assets/products/project-x.jpg",
+      "description": "Оригинальная/PRO модель Soyuz SOYUZ ASE. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 70,
+          "color": "Стандарт",
+          "qty": 1
+        },
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 77,
+          "color": "Стандарт",
+          "qty": 1
+        }
+      ],
+      "stock": 2,
+      "hands": [
+        "L"
+      ],
+      "flexes": [
+        70,
+        77
+      ],
+      "curves": [
+        "P28",
+        "P92"
+      ],
+      "colors": [],
+      "images": [
+        "assets/products/project-x.jpg"
+      ]
+    },
+    {
+      "id": "soyuz-soyuz-ase-prime",
+      "brand": "Soyuz",
+      "model": "SOYUZ ASE PRIME",
+      "category": "Оригинальные",
+      "kickPoint": "Original",
+      "price": null,
+      "badge": "Оригинал",
+      "active": true,
+      "image": "assets/products/project-x.jpg",
+      "description": "Оригинальная/PRO модель Soyuz SOYUZ ASE PRIME. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "R",
+          "curve": "P92",
+          "flex": 87,
+          "color": "Стандарт",
+          "qty": 1
+        }
+      ],
+      "stock": 1,
+      "hands": [
+        "R"
+      ],
+      "flexes": [
+        87
+      ],
+      "curves": [
+        "P92"
+      ],
+      "colors": [],
+      "images": [
+        "assets/products/project-x.jpg"
+      ]
+    },
+    {
+      "id": "x17-pro-one-1-0",
+      "brand": "Оригинал",
+      "model": "X17 PRO ONE 1.0",
+      "category": "Оригинальные",
+      "kickPoint": "Original",
+      "price": 9990,
+      "badge": "Оригинал",
+      "active": true,
+      "image": "assets/products/project-x.jpg",
+      "description": "Оригинальная/PRO модель Оригинал X17 PRO ONE 1.0. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 85,
+          "color": "Стандарт",
+          "qty": 1
+        }
+      ],
+      "stock": 1,
+      "hands": [
+        "L"
+      ],
+      "flexes": [
+        85
+      ],
+      "curves": [
+        "P28"
+      ],
+      "colors": [],
+      "images": [
+        "assets/products/project-x.jpg"
+      ]
+    },
+    {
+      "id": "bauer-nexus-league",
+      "brand": "Bauer",
+      "model": "NEXUS LEAGUE",
+      "category": "Оригинальные",
+      "kickPoint": "Original",
+      "price": null,
+      "badge": "Оригинал",
+      "active": true,
+      "image": "assets/products/hyperlite.jpg",
+      "description": "Оригинальная/PRO модель Bauer NEXUS LEAGUE. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 87,
+          "color": "Стандарт",
+          "qty": 1
+        }
+      ],
+      "stock": 1,
+      "hands": [
+        "L"
+      ],
+      "flexes": [
+        87
+      ],
+      "curves": [
+        "P92"
+      ],
+      "colors": [],
+      "images": [
+        "assets/products/hyperlite.jpg"
+      ]
+    },
+    {
+      "id": "legend-pro",
+      "brand": "Оригинал",
+      "model": "LEGEND PRO",
+      "category": "Оригинальные",
+      "kickPoint": "Original",
+      "price": 14990,
+      "badge": "Оригинал",
+      "active": true,
+      "image": "assets/products/project-x.jpg",
+      "description": "Оригинальная/PRO модель Оригинал LEGEND PRO. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P28",
+          "flex": 85,
+          "color": "Стандарт",
+          "qty": 3
+        }
+      ],
+      "stock": 3,
+      "hands": [
+        "L"
+      ],
+      "flexes": [
+        85
+      ],
+      "curves": [
+        "P28"
+      ],
+      "colors": [],
+      "images": [
+        "assets/products/project-x.jpg"
+      ]
+    },
+    {
+      "id": "bauer-vapor-x4",
+      "brand": "Bauer",
+      "model": "VAPOR X4",
+      "category": "Оригинальные",
+      "kickPoint": "Original",
+      "price": 7990,
+      "badge": "Оригинал",
+      "active": true,
+      "image": "assets/products/hyperlite.jpg",
+      "description": "Оригинальная/PRO модель Bauer VAPOR X4. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 65,
+          "color": "Стандарт",
+          "qty": 1
+        }
+      ],
+      "stock": 1,
+      "hands": [
+        "L"
+      ],
+      "flexes": [
+        65
+      ],
+      "curves": [
+        "P92"
+      ],
+      "colors": [],
+      "images": [
+        "assets/products/hyperlite.jpg"
+      ]
+    },
+    {
+      "id": "bauer-vapor-x",
+      "brand": "Bauer",
+      "model": "VAPOR X",
+      "category": "Оригинальные",
+      "kickPoint": "Original",
+      "price": 3,
+      "badge": "Оригинал",
+      "active": true,
+      "image": "assets/products/hyperlite.jpg",
+      "description": "Оригинальная/PRO модель Bauer VAPOR X. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 77,
+          "color": "Стандарт",
+          "qty": 1
+        }
+      ],
+      "stock": 1,
+      "hands": [
+        "L"
+      ],
+      "flexes": [
+        77
+      ],
+      "curves": [
+        "P92"
+      ],
+      "colors": [],
+      "images": [
+        "assets/products/hyperlite.jpg"
+      ]
+    },
+    {
+      "id": "ccm-tacks",
+      "brand": "CCM",
+      "model": "Tacks",
+      "category": "Оригинальные",
+      "kickPoint": "Original",
+      "price": 20,
+      "badge": "Оригинал",
+      "active": true,
+      "image": "assets/products/official/ccm-ghost-real-0.webp",
+      "description": "Оригинальная/PRO модель CCM Tacks. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P19",
+          "flex": 70,
+          "color": "Стандарт",
+          "qty": 1
+        },
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 75,
+          "color": "Стандарт",
+          "qty": 1
+        }
+      ],
+      "stock": 2,
+      "hands": [
+        "L",
+        "R"
+      ],
+      "flexes": [
+        70,
+        75
+      ],
+      "curves": [
+        "P19",
+        "P29"
+      ],
+      "colors": [],
+      "images": [
+        "assets/products/official/ccm-ghost-real-0.webp",
+        "assets/products/official/ccm-ghost-real-1.webp",
+        "assets/products/official/ccm-ghost-real-2.webp",
+        "assets/products/official/ccm-ghost-real-3.webp",
+        "assets/products/official/ccm-ghost-real-4.webp"
+      ]
+    },
+    {
+      "id": "ccm-jetspeed-ft",
+      "brand": "CCM",
+      "model": "JETSPEED FT",
+      "category": "Оригинальные",
+      "kickPoint": "Original",
+      "price": 660,
+      "badge": "Оригинал",
+      "active": true,
+      "image": "assets/products/project-x.jpg",
+      "description": "Оригинальная/PRO модель CCM JETSPEED FT. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "R",
+          "curve": "P29",
+          "flex": 55,
+          "color": "Стандарт",
+          "qty": 1
+        }
+      ],
+      "stock": 1,
+      "hands": [
+        "R"
+      ],
+      "flexes": [
+        55
+      ],
+      "curves": [
+        "P29"
+      ],
+      "colors": [],
+      "images": [
+        "assets/products/project-x.jpg"
+      ]
+    },
+    {
+      "id": "code-tmp2",
+      "brand": "Оригинал",
+      "model": "CODE TMP2",
+      "category": "Оригинальные",
+      "kickPoint": "Original",
+      "price": 8990,
+      "badge": "Оригинал",
+      "active": true,
+      "image": "assets/products/project-x.jpg",
+      "description": "Оригинальная/PRO модель Оригинал CODE TMP2. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P92",
+          "flex": 75,
+          "color": "Стандарт",
+          "qty": 1
+        }
+      ],
+      "stock": 1,
+      "hands": [
+        "L"
+      ],
+      "flexes": [
+        75
+      ],
+      "curves": [
+        "P92"
+      ],
+      "colors": [],
+      "images": [
+        "assets/products/project-x.jpg"
+      ]
+    },
+    {
+      "id": "90",
+      "brand": "Заряд",
+      "model": "ЗАРЯД Т90 (СПАРТАКОВЕЦ)",
+      "category": "Оригинальные",
+      "kickPoint": "Original",
+      "price": 7990,
+      "badge": "Оригинал",
+      "active": true,
+      "image": "assets/products/project-x.jpg",
+      "description": "Оригинальная/PRO модель Заряд ЗАРЯД Т90 (СПАРТАКОВЕЦ). Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P3-10",
+          "flex": 75,
+          "color": "Стандарт",
+          "qty": 1
+        }
+      ],
+      "stock": 1,
+      "hands": [
+        "L"
+      ],
+      "flexes": [
+        75
+      ],
+      "curves": [
+        "P3-10"
+      ],
+      "colors": [],
+      "images": [
+        "assets/products/project-x.jpg"
+      ]
+    },
+    {
+      "id": "c3",
+      "brand": "Заряд",
+      "model": "ЗАРЯД C3-",
+      "category": "Оригинальные",
+      "kickPoint": "Original",
+      "price": 400,
+      "badge": "Оригинал",
+      "active": true,
+      "image": "assets/products/project-x.jpg",
+      "description": "Оригинальная/PRO модель Заряд ЗАРЯД C3-. Грип-лента в подарок к каждой клюшке.",
+      "variants": [
+        {
+          "hand": "L",
+          "curve": "P3-10",
+          "flex": 60,
+          "color": "Стандарт",
+          "qty": 1
+        }
+      ],
+      "stock": 1,
+      "hands": [
+        "L"
+      ],
+      "flexes": [
+        60
+      ],
+      "curves": [
+        "P3-10"
+      ],
+      "colors": [],
+      "images": [
+        "assets/products/project-x.jpg"
+      ]
+    },
+    {
+      "id": "bauer-velocity-x5pro",
+      "brand": "Bauer",
+      "model": "Краги Velocity(X5pro) Черно-белые",
+      "category": "Краги",
+      "kickPoint": "Защита",
+      "price": 9990,
+      "badge": "Краги",
+      "active": true,
+      "image": "assets/products/gloves/x5-1.jpg",
+      "description": "Профессиональные хоккейные краги. Уточняйте размер и цвет.",
+      "variants": [
+        {
+          "hand": "Пара",
+          "curve": "14\"",
+          "flex": 14,
+          "color": "Чёрно-белые",
+          "qty": 1
+        }
+      ],
+      "stock": 1,
+      "hands": [
+        "Пара"
+      ],
+      "flexes": [
+        14
+      ],
+      "curves": [
+        "14\""
+      ],
+      "colors": [
+        "Чёрно-белые"
+      ],
+      "images": [
+        "assets/products/gloves/x5-1.jpg"
+      ]
+    },
+    {
+      "id": "bauer-morph1",
+      "brand": "Bauer",
+      "model": "Краги MORPH1 Сине-Белые",
+      "category": "Краги",
+      "kickPoint": "Защита",
+      "price": 10990,
+      "badge": "Краги",
+      "active": true,
+      "image": "assets/products/gloves/mach-1.jpg",
+      "description": "Профессиональные хоккейные краги. Уточняйте размер и цвет.",
+      "variants": [
+        {
+          "hand": "Пара",
+          "curve": "15\"",
+          "flex": 15,
+          "color": "Сине-белые",
+          "qty": 1
+        }
+      ],
+      "stock": 1,
+      "hands": [
+        "Пара"
+      ],
+      "flexes": [
+        15
+      ],
+      "curves": [
+        "15\""
+      ],
+      "colors": [
+        "Сине-белые"
+      ],
+      "images": [
+        "assets/products/gloves/mach-1.jpg"
+      ]
+    },
+    {
+      "id": "bauer-fuse",
+      "brand": "Bauer",
+      "model": "Краги FUSE",
+      "category": "Краги",
+      "kickPoint": "Защита",
+      "price": 6990,
+      "badge": "Краги",
+      "active": true,
+      "image": "assets/products/gloves/fuse-1.jpg",
+      "description": "Профессиональные хоккейные краги. Уточняйте размер и цвет.",
+      "variants": [
+        {
+          "hand": "Пара",
+          "curve": "13\"",
+          "flex": 13,
+          "color": "В ассортименте",
+          "qty": 21
+        },
+        {
+          "hand": "Пара",
+          "curve": "14\"",
+          "flex": 14,
+          "color": "В ассортименте",
+          "qty": 6
+        }
+      ],
+      "stock": 27,
+      "hands": [
+        "Пара"
+      ],
+      "flexes": [
+        13,
+        14
+      ],
+      "curves": [
+        "13\"",
+        "14\""
+      ],
+      "colors": [
+        "В ассортименте"
+      ],
+      "images": [
+        "assets/products/gloves/fuse-1.jpg"
+      ]
+    },
+    {
+      "id": "bauer-flylite",
+      "brand": "Bauer",
+      "model": "Краги FLYLITE",
+      "category": "Краги",
+      "kickPoint": "Защита",
+      "price": 6990,
+      "badge": "Краги",
+      "active": true,
+      "image": "assets/products/gloves/flylite-1.jpg",
+      "description": "Профессиональные хоккейные краги. Уточняйте размер и цвет.",
+      "variants": [
+        {
+          "hand": "Пара",
+          "curve": "13\"",
+          "flex": 13,
+          "color": "В ассортименте",
+          "qty": 0
+        },
+        {
+          "hand": "Пара",
+          "curve": "14\"",
+          "flex": 14,
+          "color": "В ассортименте",
+          "qty": 0
+        }
+      ],
+      "stock": 0,
+      "hands": [
+        "L",
+        "R"
+      ],
+      "flexes": [],
+      "curves": [],
+      "colors": [],
+      "images": [
+        "assets/products/gloves/flylite-1.jpg"
+      ]
+    },
+    {
+      "id": "bauer-mach",
+      "brand": "Bauer",
+      "model": "Краги MACH",
+      "category": "Краги",
+      "kickPoint": "Защита",
+      "price": 6990,
+      "badge": "Краги",
+      "active": true,
+      "image": "assets/products/gloves/mach-1.jpg",
+      "description": "Профессиональные хоккейные краги. Уточняйте размер и цвет.",
+      "variants": [
+        {
+          "hand": "Пара",
+          "curve": "9\"",
+          "flex": 9,
+          "color": "В ассортименте",
+          "qty": 0
+        },
+        {
+          "hand": "Пара",
+          "curve": "12\"",
+          "flex": 12,
+          "color": "В ассортименте",
+          "qty": 0
+        },
+        {
+          "hand": "Пара",
+          "curve": "13\"",
+          "flex": 13,
+          "color": "В ассортименте",
+          "qty": 5
+        },
+        {
+          "hand": "Пара",
+          "curve": "14\"",
+          "flex": 14,
+          "color": "В ассортименте",
+          "qty": 4
+        },
+        {
+          "hand": "Пара",
+          "curve": "15\"",
+          "flex": 15,
+          "color": "В ассортименте",
+          "qty": 2
+        },
+        {
+          "hand": "Пара",
+          "curve": "12\"",
+          "flex": 12,
+          "color": "В ассортименте",
+          "qty": 0
+        },
+        {
+          "hand": "Пара",
+          "curve": "13\"",
+          "flex": 13,
+          "color": "В ассортименте",
+          "qty": 2
+        },
+        {
+          "hand": "Пара",
+          "curve": "14\"",
+          "flex": 14,
+          "color": "В ассортименте",
+          "qty": 0
+        },
+        {
+          "hand": "Пара",
+          "curve": "10\"",
+          "flex": 10,
+          "color": "В ассортименте",
+          "qty": 0
+        },
+        {
+          "hand": "Пара",
+          "curve": "11\"",
+          "flex": 11,
+          "color": "В ассортименте",
+          "qty": 1
+        },
+        {
+          "hand": "Пара",
+          "curve": "15\"",
+          "flex": 15,
+          "color": "В ассортименте",
+          "qty": 3
+        },
+        {
+          "hand": "Пара",
+          "curve": "12\"",
+          "flex": 12,
+          "color": "В ассортименте",
+          "qty": 2
+        },
+        {
+          "hand": "Пара",
+          "curve": "13\"",
+          "flex": 13,
+          "color": "В ассортименте",
+          "qty": 5
+        }
+      ],
+      "stock": 24,
+      "hands": [
+        "Пара"
+      ],
+      "flexes": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "curves": [
+        "11\"",
+        "12\"",
+        "13\"",
+        "14\"",
+        "15\""
+      ],
+      "colors": [
+        "В ассортименте"
+      ],
+      "images": [
+        "assets/products/gloves/mach-1.jpg"
+      ]
+    },
+    {
+      "id": "ccm-ft8-pro",
+      "brand": "CCM",
+      "model": "Краги FT8 PRO",
+      "category": "Краги",
+      "kickPoint": "Защита",
+      "price": 6990,
+      "badge": "Краги",
+      "active": true,
+      "image": "assets/products/gloves/mach-1.jpg",
+      "description": "Профессиональные хоккейные краги. Уточняйте размер и цвет.",
+      "variants": [
+        {
+          "hand": "Пара",
+          "curve": "13\"",
+          "flex": 13,
+          "color": "В ассортименте",
+          "qty": 0
+        },
+        {
+          "hand": "Пара",
+          "curve": "14\"",
+          "flex": 14,
+          "color": "В ассортименте",
+          "qty": 1
+        },
+        {
+          "hand": "Пара",
+          "curve": "13\"",
+          "flex": 13,
+          "color": "В ассортименте",
+          "qty": 2
+        },
+        {
+          "hand": "Пара",
+          "curve": "14\"",
+          "flex": 14,
+          "color": "В ассортименте",
+          "qty": 2
+        }
+      ],
+      "stock": 5,
+      "hands": [
+        "Пара"
+      ],
+      "flexes": [
+        13,
+        14
+      ],
+      "curves": [
+        "13\"",
+        "14\""
+      ],
+      "colors": [
+        "В ассортименте"
+      ],
+      "images": [
+        "assets/products/gloves/mach-1.jpg"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "author": "Алексей М.",
+      "rating": 5,
+      "date": "18 ноября 2026",
+      "item": "Bauer Vapor Hyperlite 2 (87 flex, P92)",
+      "text": "Заказывал Hyperlite 2 в Санкт-Петербург. Продавец оперативно ответил в Telegram, скинул живые фото с весами и серийным номером, отправил СДЭКом в тот же день. Клюшка оригинал, упакована в жёсткий тубус. Рекомендую!",
+      "dealType": "Сделка состоялась на Авито"
+    },
+    {
+      "id": "rev-2",
+      "author": "Дмитрий К.",
+      "rating": 5,
+      "date": "11 ноября 2026",
+      "item": "CCM Ribcor Trigger 8 Pro (75 flex, P29)",
+      "text": "Отличный магазин! Помогли подобрать правильный флекс под рост и вес, не пытались впарить что подороже. Встретились в Москве, всё проверили на месте. На льду клюшка — пушка.",
+      "dealType": "Сделка состоялась на Авито"
+    },
+    {
+      "id": "rev-3",
+      "author": "Игорь В.",
+      "rating": 5,
+      "date": "2 ноября 2026",
+      "item": "Bauer Nexus Sync (77 flex, P92)",
+      "text": "Уже вторая клюшка, которую беру здесь. Всегда чёткое наличие, честные цены и быстрая связь. Приятно иметь дело с людьми, которые реально разбираются в хоккее.",
+      "dealType": "Сделка состоялась на Авито"
+    },
+    {
+      "id": "rev-4",
+      "author": "Сергей П.",
+      "rating": 5,
+      "date": "24 октября 2026",
+      "item": "Warrior Alpha LX2 Pro INT (65 flex)",
+      "text": "Покупал сыну переходную клюшку. Продавец всё подробно объяснил, прислал видеообзор перед отправкой. Дошло в Казань за 3 дня без единой царапины.",
+      "dealType": "Сделка состоялась на Авито"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-1004",
+      "createdAt": "2026-12-02T20:10:37",
+      "stickId": "custom-selection",
+      "stickName": "🎯 ПОДБОР КЛЮШКИ",
+      "price": 0,
+      "hand": "L",
+      "flex": "Рост 178 / Вес 78",
+      "curve": "Быстрый кистевой (Low Kick)",
+      "quantity": 1,
+      "items": [],
+      "clientName": "hshdh",
+      "contactMethod": "Telegram",
+      "contactValue": "hehehe",
+      "comment": "Предварительная рекомендация:\nФлекс: ~75 Flex (SR) · Точка прогиба: Быстрый кистевой (Low Kick) · Загиб: P28 или P92",
+      "status": "new"
+    },
+    {
+      "id": "ORD-1003",
+      "createdAt": "2026-12-02T20:10:08",
+      "stickId": "custom-selection",
+      "stickName": "🎯 ПОДБОР КЛЮШКИ",
+      "price": 0,
+      "hand": "L",
+      "flex": "Рост 178 / Вес 78",
+      "curve": "Быстрый кистевой (Low Kick)",
+      "quantity": 1,
+      "items": [],
+      "clientName": "hdshhs",
+      "contactMethod": "Telegram",
+      "contactValue": "hehehe",
+      "comment": "Предварительная рекомендация:\nФлекс: ~75 Flex (SR) · Точка прогиба: Быстрый кистевой (Low Kick) · Загиб: P28 или P92",
+      "status": "new"
+    },
+    {
+      "id": "ORD-1002",
+      "createdAt": "2026-12-02T20:00:44",
+      "stickId": "cart",
+      "stickName": "Корзина (2 шт.): CCM UNLEASHED PRO (сер), CCM TACKS RECHARGE PRO (Стандарт)",
+      "price": 15998,
+      "hand": "L",
+      "flex": "",
+      "curve": "",
+      "quantity": 2,
+      "items": [
+        {
+          "stickId": "ccm-unleashed-pro",
+          "stickName": "CCM UNLEASHED PRO (сер)",
+          "image": "assets/products/official/ccm-unleashed-real-0.webp",
+          "price": 7999,
+          "hand": "L",
+          "curve": "P29",
+          "flex": 85,
+          "color": "сер",
+          "quantity": 1
+        },
+        {
+          "stickId": "ccm-tacks-recharge-pro",
+          "stickName": "CCM TACKS RECHARGE PRO (Стандарт)",
+          "image": "assets/products/official/ccm-ghost-real-0.webp",
+          "price": 7999,
+          "hand": "L",
+          "curve": "P29",
+          "flex": 70,
+          "color": "Стандарт",
+          "quantity": 1
+        }
+      ],
+      "clientName": "3213",
+      "contactMethod": "WhatsApp",
+      "contactValue": "21312312313",
+      "comment": "1232131231",
+      "status": "in_progress"
+    },
+    {
+      "id": "ORD-1001",
+      "createdAt": "2026-12-02T18:53:36",
+      "stickId": "ccm-unleashed-pro",
+      "stickName": "CCM UNLEASHED PRO (сер)",
+      "price": 7999,
+      "hand": "L",
+      "flex": 85,
+      "curve": "P29",
+      "quantity": 1,
+      "clientName": "ввава",
+      "contactMethod": "Telegram",
+      "contactValue": "+79030789432",
+      "comment": "авава",
+      "status": "in_progress"
+    }
+  ]
+}
