@@ -244,7 +244,7 @@ class TelegramBotRunner:
                 return
 
             if text.startswith("/start"):
-                webapp_url = (settings.get("webAppUrl") or "").strip()
+                webapp_url = (settings.get("webAppUrl") or APP_URL or "").strip()
                 welcome = (
                     "🏒 <b>Добро пожаловать в Hockey Sticks Market!</b>\n\n"
                     "Актуальное наличие игровых и PRO-клюшек CCM, Bauer, Заряд, Sherwood и краг.\n"
@@ -322,7 +322,7 @@ class TelegramBotRunner:
                 db = read_db()
                 settings = db.get("settings", {})
                 token = (settings.get("telegramBotToken") or "").strip()
-                webapp_url = (settings.get("webAppUrl") or "").strip()
+                webapp_url = (settings.get("webAppUrl") or APP_URL or "").strip()
 
                 if not token:
                     self._last_token = ""
