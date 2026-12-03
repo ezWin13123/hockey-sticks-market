@@ -243,8 +243,70 @@ class TelegramBotRunner:
                 })
                 return
 
+            if text.startswith("/setadmin"):
+                parts = text.split(maxsplit=1)
+                pwd = parts[1].strip() if len(parts) > 1 else ""
+                expected = str(settings.get("adminPassword") or "admin")
+                if pwd != expected:
+                    tg_api_call(token, "sendMessage", {
+                        "chat_id": chat_id,
+                        "text": "❌ Неверный пароль. Используйте: <code>/setadmin ваш_пароль</code>",
+                        "parse_mode": "HTML",
+                    })
+                    return
+                ids = parse_admin_chat_ids(settings)
+                if str(chat_id) not in ids:
+                    ids.append(str(chat_id))
+                    db = read_db()
+                    db.setdefault("settings", {})["telegramChatId"] = ", ".join(ids)
+                    write_db(db)
+                webapp_url = (settings.get("webAppUrl") or APP_URL or "").strip()
+                admin_url = f"{webapp_url}/admin" if webapp_url.startswith("https://") else ""
+                payload = {
+                    "chat_id": chat_id,
+                    "parse_mode": "HTML",
+                    "text": (
+                        "✅ <b>Ваш Telegram подключён как админ!</b>\n\n"
+                        "Теперь все заказы будут приходить сюда с кнопками управления, "
+                        "а в админ-панель можно заходить прямо из этого чата."
+                    ),
+                }
+                if admin_url:
+                    payload["reply_markup"] = {
+                        "inline_keyboard": [[
+                            {"text": "⚙️ Открыть админ-панель", "web_app": {"url": admin_url}}
+                        ]]
+                    }
+                tg_api_call(token, "sendMessage", payload)
+                return
+
+            if text.startswith("/admin"):
+                webapp_url = (settings.get("webAppUrl") or APP_URL or "").strip()
+                admin_ids = parse_admin_chat_ids(settings)
+                if admin_ids and str(chat_id) not in admin_ids:
+                    tg_api_call(token, "sendMessage", {
+                        "chat_id": chat_id,
+                        "text": "🔒 Чтобы получить доступ к админке, введите: <code>/setadmin пароль</code>",
+                        "parse_mode": "HTML",
+                    })
+                    return
+                if webapp_url.startswith("https://"):
+                    tg_api_call(token, "sendMessage", {
+                        "chat_id": chat_id,
+                        "text": "⚙️ <b>Админ-панель Hockey Sticks Market</b>\nРедактируйте наличие, цены и загружайте фото прямо с телефона:",
+                        "parse_mode": "HTML",
+                        "reply_markup": {
+                            "inline_keyboard": [[
+                                {"text": "⚙️ Открыть админ-панель", "web_app": {"url": f"{webapp_url}/admin"}}
+                            ]]
+                        },
+                    })
+                return
+
             if text.startswith("/start"):
                 webapp_url = (settings.get("webAppUrl") or APP_URL or "").strip()
+                admin_ids = parse_admin_chat_ids(settings)
+                is_admin = str(chat_id) in admin_ids
                 welcome = (
                     "🏒 <b>Добро пожаловать в Hockey Sticks Market!</b>\n\n"
                     "Актуальное наличие игровых и PRO-клюшек CCM, Bauer, Заряд, Sherwood и краг.\n"
@@ -256,11 +318,10 @@ class TelegramBotRunner:
                     "parse_mode": "HTML",
                 }
                 if webapp_url.startswith("https://"):
-                    payload["reply_markup"] = {
-                        "inline_keyboard": [[
-                            {"text": "🏒 Открыть магазин", "web_app": {"url": webapp_url}}
-                        ]]
-                    }
+                    kb = [[{"text": "🏒 Открыть магазин", "web_app": {"url": webapp_url}}]]
+                    if is_admin:
+                        kb.append([{"text": "⚙️ Админ-панель", "web_app": {"url": f"{webapp_url}/admin"}}])
+                    payload["reply_markup"] = {"inline_keyboard": kb}
                 else:
                     payload["text"] += "\n\n<i>Mini App скоро будет подключён (укажите HTTPS URL в админ-панели).</i>"
                 tg_api_call(token, "sendMessage", payload)
@@ -408,6 +469,26 @@ class HockeyStoreHandler(http.server.SimpleHTTPRequestHandler):
     def do_POST(self):
         parsed = urllib.parse.urlparse(self.path)
         path = parsed.path
+
+        if path == "/api/upload":
+            import base64
+            body = self._read_json_body()
+            data_url = body.get("data") or ""
+            orig_name = body.get("filename") or "photo.jpg"
+            if "," in data_url:
+                header, b64 = data_url.split(",", 1)
+            else:
+                b64 = data_url
+            if not b64:
+                return self._send_json(400, {"error": "Пустой файл"})
+            ext = Path(orig_name).suffix.lower()
+            if ext not in (".jpg", ".jpeg", ".png", ".webp"):
+                ext = ".jpg"
+            uploads_dir = BASE_DIR / "assets" / "uploads"
+            uploads_dir.mkdir(parents=True, exist_ok=True)
+            safe_name = f"img-{int(time.time() * 1000)}{ext}"
+            (uploads_dir / safe_name).write_bytes(base64.b64decode(b64))
+            return self._send_json(201, {"url": f"assets/uploads/{safe_name}"})
 
         if path == "/api/auth":
             body = self._read_json_body()

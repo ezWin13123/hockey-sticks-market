@@ -5,6 +5,13 @@ let invCategory = "ALL";
 let knownOrderIds = new Set();
 let pollTimer = null;
 
+if (window.Telegram && window.Telegram.WebApp) {
+  try {
+    window.Telegram.WebApp.ready();
+    window.Telegram.WebApp.expand();
+  } catch (e) {}
+}
+
 const formatPrice = (v) => (v ? new Intl.NumberFormat("ru-RU").format(Number(v)) + " ₽" : "По запросу");
 
 function showToast(msg) {
@@ -458,6 +465,7 @@ function renderSettings() {
 
 // Visual Variant Matrix Editor Modal
 let editingVariants = [];
+let editingImages = [];
 
 window.openStickModal = function (stickId = null) {
   const existing = stickId ? (adminData.sticks || []).find((s) => s.id === stickId) : null;
@@ -469,11 +477,13 @@ window.openStickModal = function (stickId = null) {
     price: 7999,
     stock: 1,
     badge: "",
-    image: "assets/products/ft9-pro-06.jpg",
+    image: "assets/products/official/ccm-ft9-real-0.webp",
+    images: ["assets/products/official/ccm-ft9-real-0.webp"],
     variants: [{ hand: "L", curve: "P29", flex: 75, color: "Стандарт", qty: 1 }],
     active: true
   };
   editingVariants = JSON.parse(JSON.stringify(s.variants || []));
+  editingImages = [...(s.images && s.images.length ? s.images : (s.image ? [s.image] : []))];
 
   document.getElementById("stickModalBody").innerHTML = `
     <h3 class="font-display" style="font-size:1.5rem; margin-bottom:14px;">
@@ -516,9 +526,15 @@ window.openStickModal = function (stickId = null) {
           <input id="stBadge" class="input-light full-width" value="${s.badge || ""}" />
         </div>
         <div class="form-group">
-          <label class="form-label">Фото (путь или URL)</label>
-          <input id="stImage" class="input-light full-width" value="${s.image || ""}" />
+          <label class="form-label">Загрузить фото с телефона / ПК</label>
+          <input id="stFileUpload" type="file" accept="image/*" multiple class="input-light full-width" style="padding:7px;" />
         </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Фотографии товара (первая — главная)</label>
+        <div id="imagesPreviewRow" style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:8px;"></div>
+        <input id="stImage" class="input-light full-width" value="${s.image || ""}" placeholder="Или вставьте URL фото..." />
       </div>
 
       <div class="form-group">
@@ -540,6 +556,30 @@ window.openStickModal = function (stickId = null) {
   `;
 
   renderVariantsEditor();
+  renderImagesEditor();
+
+  document.getElementById("stFileUpload").addEventListener("change", async (e) => {
+    const files = Array.from(e.target.files || []);
+    for (const file of files) {
+      const dataUrl = await new Promise((resolve) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result);
+        reader.readAsDataURL(file);
+      });
+      const res = await fetch("/api/upload", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ filename: file.name, data: dataUrl })
+      });
+      const out = await res.json();
+      if (res.ok && out.url) {
+        editingImages.unshift(out.url);
+        document.getElementById("stImage").value = editingImages[0];
+      }
+    }
+    renderImagesEditor();
+    showToast(`Загружено фото: ${files.length}`);
+  });
   document.getElementById("stCategory").addEventListener("change", (e) => {
     const isGloves = e.target.value === "Краги";
     document.getElementById("variantsLabel").textContent = isGloves
@@ -563,6 +603,30 @@ window.openStickModal = function (stickId = null) {
       }
     }
     renderVariantsEditor();
+  renderImagesEditor();
+
+  document.getElementById("stFileUpload").addEventListener("change", async (e) => {
+    const files = Array.from(e.target.files || []);
+    for (const file of files) {
+      const dataUrl = await new Promise((resolve) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result);
+        reader.readAsDataURL(file);
+      });
+      const res = await fetch("/api/upload", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ filename: file.name, data: dataUrl })
+      });
+      const out = await res.json();
+      if (res.ok && out.url) {
+        editingImages.unshift(out.url);
+        document.getElementById("stImage").value = editingImages[0];
+      }
+    }
+    renderImagesEditor();
+    showToast(`Загружено фото: ${files.length}`);
+  });
   });
 
   document.getElementById("addVariantBtn").addEventListener("click", () => {
@@ -573,6 +637,30 @@ window.openStickModal = function (stickId = null) {
       editingVariants.push({ hand: "L", curve: "P29", flex: 75, color: "Стандарт", qty: 1 });
     }
     renderVariantsEditor();
+  renderImagesEditor();
+
+  document.getElementById("stFileUpload").addEventListener("change", async (e) => {
+    const files = Array.from(e.target.files || []);
+    for (const file of files) {
+      const dataUrl = await new Promise((resolve) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result);
+        reader.readAsDataURL(file);
+      });
+      const res = await fetch("/api/upload", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ filename: file.name, data: dataUrl })
+      });
+      const out = await res.json();
+      if (res.ok && out.url) {
+        editingImages.unshift(out.url);
+        document.getElementById("stImage").value = editingImages[0];
+      }
+    }
+    renderImagesEditor();
+    showToast(`Загружено фото: ${files.length}`);
+  });
   });
 
   document.getElementById("stickModal").classList.add("open");
@@ -588,7 +676,8 @@ window.openStickModal = function (stickId = null) {
       category: document.getElementById("stCategory").value,
       price: document.getElementById("stPrice").value ? Number(document.getElementById("stPrice").value) : null,
       badge: document.getElementById("stBadge").value.trim(),
-      image: document.getElementById("stImage").value.trim() || "assets/products/ft9-pro-06.jpg",
+      image: document.getElementById("stImage").value.trim() || editingImages[0] || "assets/products/official/ccm-ft9-real-0.webp",
+      images: editingImages.length ? editingImages : [document.getElementById("stImage").value.trim() || "assets/products/official/ccm-ft9-real-0.webp"],
       variants: editingVariants,
       stock: totalStock,
       hands: Array.from(new Set(avail.map((v) => v.hand))),
@@ -616,6 +705,17 @@ window.openStickModal = function (stickId = null) {
     loadAdminData(true);
   });
 };
+
+function renderImagesEditor() {
+  const row = document.getElementById("imagesPreviewRow");
+  if (!row) return;
+  row.innerHTML = editingImages.map((img, i) => `
+    <div style="position:relative; width:64px; height:64px; border:1px solid var(--border); border-radius:8px; padding:4px; background:#fff;">
+      <img src="${img}" style="width:100%; height:100%; object-fit:contain;" />
+      <button type="button" onclick="editingImages.splice(${i},1); document.getElementById('stImage').value=editingImages[0]||''; renderImagesEditor();" style="position:absolute; top:-6px; right:-6px; width:20px; height:20px; border-radius:50%; border:none; background:var(--red); color:#fff; font-size:12px; cursor:pointer;">×</button>
+    </div>
+  `).join("");
+}
 
 function renderVariantsEditor() {
   const c = document.getElementById("variantsContainer");
