@@ -691,8 +691,26 @@ class ThreadingHTTPServer(socketserver.ThreadingMixIn, http.server.HTTPServer):
     daemon_threads = True
 
 
+def start_keepalive_loop():
+    """Ping the public HTTPS /health URL every 4 minutes so the server stays warm."""
+    def _ping_loop():
+        while True:
+            time.sleep(240)
+            if APP_URL.startswith("https://"):
+                try:
+                    req = urllib.request.Request(f"{APP_URL}/health", headers={"User-Agent": "KeepAlive/1.0"})
+                    with urllib.request.urlopen(req, timeout=15):
+                        pass
+                except Exception:
+                    pass
+
+    t = threading.Thread(target=_ping_loop, daemon=True)
+    t.start()
+
+
 if __name__ == "__main__":
     BOT_RUNNER.start()
+    start_keepalive_loop()
     print(f"Hockey Stick Market Mini App server running on http://localhost:{PORT}")
     server = ThreadingHTTPServer(("0.0.0.0", PORT), HockeyStoreHandler)
     try:
